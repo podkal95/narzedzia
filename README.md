@@ -4,7 +4,13 @@ Narzędzie z okienkiem (PowerShell + WinForms) do szybkiego serwisu komputera kl
 
 ## Uruchomienie
 
-W PowerShellu (najlepiej jako administrator):
+W PowerShellu (najlepiej jako administrator), krótko:
+
+```powershell
+irm podkal95.github.io/narzedzia | iex
+```
+
+Krótki link wskazuje zawsze najnowszą wersję. Pełny adres, gdyby krótki nie działał:
 
 ```powershell
 irm https://raw.githubusercontent.com/podkal95/narzedzia/main/uslugi.ps1 | iex
